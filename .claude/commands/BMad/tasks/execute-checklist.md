@@ -59,7 +59,7 @@ If the user asks or does not specify a specific checklist, list the checklists a
 5. **Section Analysis**
 
    For each section:
-   - think step by step to calculate pass rate
+   - Report passed, failed, partial and excluded counts. Divide passes by applicable checks, or report N/A if none apply.
    - Identify common themes in failed items
    - Provide specific recommendations for improvement
    - In interactive mode, discuss findings with user
